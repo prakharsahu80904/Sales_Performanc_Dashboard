@@ -1,0 +1,34 @@
+# SALES PERFORMANCE DASHBOARD
+## Data Quality Report
+
+### 1. Dataset Information
+- Dataset Name: Retail Sales Dataset
+- Total Records: 5000
+- Total Columns: 12
+- Cleaned Dataset: cleaned_sales.csv
+
+### 2. Data Cleaning Activities
+- Checked missing values.
+- Checked duplicate records.
+- Checked negative revenue values.
+- Checked negative quantity values.
+- Converted order_date into proper date format.
+- Checked invalid date values.
+
+### 3. Data Quality Results
+
+| Check | Result |
+|---|---|
+| Missing Values | 0 |
+| Duplicate Records | 0 |
+| Negative Revenue | 0 |
+| Negative Quantity | 0 |
+| Invalid Dates | 0 |
+| Final Records | 5000 |
+
+### 4. Conclusion
+The dataset was successfully checked and cleaned using Python Pandas.
+
+All 5000 records were retained after the data quality checks.
+
+The cleaned dataset was imported into Oracle SQL and Power BI for analysis and dashboard creation.

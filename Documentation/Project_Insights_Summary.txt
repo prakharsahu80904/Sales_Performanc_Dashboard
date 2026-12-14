@@ -1,0 +1,31 @@
+# SALES PERFORMANCE DASHBOARD
+## Project Insights Summary
+
+### 1. Overall Sales Performance
+- Total Revenue: 5,109,775.74
+- Total Orders: 5,000
+- Total Quantity Sold: 20,224
+- Average Order Value: 1,021.96
+
+### 2. Region-wise Sales Insights
+- West has the highest sales: 1,345,582.16
+- North sales: 1,281,508.45
+- South sales: 1,246,640.90
+- East has the lowest sales: 1,236,044.23
+
+### 3. Category-wise Sales Insights
+- Electronics has the highest sales: 1,829,899.22
+- Clothing sales: 1,531,931.72
+- Home sales: 982,083.92
+- Beauty has the lowest sales: 765,860.88
+
+### 4. Key Findings
+1. West is the best-performing region.
+2. Electronics is the highest-selling product category by revenue.
+3. Beauty contributes the lowest category revenue.
+4. The business generated over 5.1 million in total revenue.
+
+### 5. Conclusion
+The project successfully analyzes retail sales data using Python, Oracle SQL and Power BI.
+
+The interactive dashboard helps understand sales performance, regional contribution and product category trends.

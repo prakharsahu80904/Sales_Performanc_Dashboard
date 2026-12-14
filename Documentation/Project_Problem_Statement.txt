@@ -1,0 +1,30 @@
+# SALES PERFORMANCE DASHBOARD
+
+## 1. Problem Statement
+The main objective of this project is to analyze retail sales data and create an interactive Sales Performance Dashboard.
+
+The project helps understand sales performance, customer purchasing behavior, regional sales and product category performance.
+
+## 2. Project Objectives
+- Clean raw sales data using Python.
+- Analyze sales data using Python Pandas.
+- Store and query sales data using Oracle SQL.
+- Create an interactive dashboard using Power BI.
+- Identify important sales trends and business insights.
+
+## 3. Key Performance Indicators (KPIs)
+
+1. Total Revenue: Total money generated from sales.
+2. Total Orders: Total number of orders.
+3. Total Quantity Sold: Total units sold.
+4. Average Order Value: Average revenue per order.
+
+## 4. Tools and Technologies
+- Python
+- Pandas
+- Oracle SQL
+- Power BI
+- VS Code
+
+## 5. Expected Outcome
+An interactive dashboard that helps users understand sales performance through KPIs, charts and filters.
